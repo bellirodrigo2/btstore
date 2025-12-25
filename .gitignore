@@ -9,6 +9,7 @@ MinSizeRel/
 RelWithDebInfo/
 
 todo
+plan.md
 
 # Test and benchmark folders
 test_*/
